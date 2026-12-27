@@ -13,7 +13,7 @@ scrape_configs:
 
     basic_auth:
       username: prometheus@system.infra
-      password: ae03a55f-7f71-46eb-afb7-91cdd8cf8ebd
+      password: "CHANGE_ME"
 
     static_configs:
       - targets:
